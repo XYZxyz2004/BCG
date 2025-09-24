@@ -1,0 +1,242 @@
+Dependencies for Project 'PEIKI', Target 'PEIKI': (DO NOT MODIFY !)
+CompilerVersion: 5060960::V5.06 update 7 (build 960)::.\ARM_Compiler_5.06u7
+F (..\STM32L4xx_HAL_Driver\Src\stm32l4xx_hal.c)(0x634A4F2C)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\Hardware -I ..\ADS129x -I ..\FATFS\exfuns -I ..\FATFS\src -I ..\FATFS\src\option -I ..\STM32L4xx_HAL_Driver\Inc -I ..\STM32L4xx_HAL_Driver\Inc\Legacy -I ..\STM32L4xx_HAL_Driver\Src -I ..\STM32L4xx_HAL_Driver\Src\Legacy -I ..\APP-IF:\KEIL5\packs\Keil\STM32L4xx_DFP\3.1.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="539" -DSTM32L432xx -DUSE_HAL_DRIVER -DSTM32L432xx-o ..\output\stm32l4xx_hal.o --omf_browse ..\output\stm32l4xx_hal.crf --depend ..\output\stm32l4xx_hal.d)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal.h)(0x634A4F4E)
+I (..\CORE\stm32l4xx_hal_conf.h)(0x634A4F04)
+I (..\USER\main.h)(0x634A4EF4)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_rcc.h)(0x634A4F3E)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_def.h)(0x634A4F4A)
+I (..\CORE\stm32l4xx.h)(0x634A4F06)
+F (..\STM32L4xx_HAL_Driver\Src\stm32l4xx_hal_cortex.c)(0x634A4F2C)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\Hardware -I ..\ADS129x -I ..\FATFS\exfuns -I ..\FATFS\src -I ..\FATFS\src\option -I ..\STM32L4xx_HAL_Driver\Inc -I ..\STM32L4xx_HAL_Driver\Inc\Legacy -I ..\STM32L4xx_HAL_Driver\Src -I ..\STM32L4xx_HAL_Driver\Src\Legacy -I ..\APP-IF:\KEIL5\packs\Keil\STM32L4xx_DFP\3.1.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="539" -DSTM32L432xx -DUSE_HAL_DRIVER -DSTM32L432xx-o ..\output\stm32l4xx_hal_cortex.o --omf_browse ..\output\stm32l4xx_hal_cortex.crf --depend ..\output\stm32l4xx_hal_cortex.d)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal.h)(0x634A4F4E)
+I (..\CORE\stm32l4xx_hal_conf.h)(0x634A4F04)
+I (..\USER\main.h)(0x634A4EF4)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_rcc.h)(0x634A4F3E)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_def.h)(0x634A4F4A)
+I (..\CORE\stm32l4xx.h)(0x634A4F06)
+F (..\STM32L4xx_HAL_Driver\Src\stm32l4xx_hal_gpio.c)(0x634A4F24)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\Hardware -I ..\ADS129x -I ..\FATFS\exfuns -I ..\FATFS\src -I ..\FATFS\src\option -I ..\STM32L4xx_HAL_Driver\Inc -I ..\STM32L4xx_HAL_Driver\Inc\Legacy -I ..\STM32L4xx_HAL_Driver\Src -I ..\STM32L4xx_HAL_Driver\Src\Legacy -I ..\APP-IF:\KEIL5\packs\Keil\STM32L4xx_DFP\3.1.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="539" -DSTM32L432xx -DUSE_HAL_DRIVER -DSTM32L432xx-o ..\output\stm32l4xx_hal_gpio.o --omf_browse ..\output\stm32l4xx_hal_gpio.crf --depend ..\output\stm32l4xx_hal_gpio.d)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal.h)(0x634A4F4E)
+I (..\CORE\stm32l4xx_hal_conf.h)(0x634A4F04)
+I (..\USER\main.h)(0x634A4EF4)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_rcc.h)(0x634A4F3E)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_def.h)(0x634A4F4A)
+I (..\CORE\stm32l4xx.h)(0x634A4F06)
+F (..\STM32L4xx_HAL_Driver\Src\stm32l4xx_hal_pwr.c)(0x634A4F1E)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\Hardware -I ..\ADS129x -I ..\FATFS\exfuns -I ..\FATFS\src -I ..\FATFS\src\option -I ..\STM32L4xx_HAL_Driver\Inc -I ..\STM32L4xx_HAL_Driver\Inc\Legacy -I ..\STM32L4xx_HAL_Driver\Src -I ..\STM32L4xx_HAL_Driver\Src\Legacy -I ..\APP-IF:\KEIL5\packs\Keil\STM32L4xx_DFP\3.1.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="539" -DSTM32L432xx -DUSE_HAL_DRIVER -DSTM32L432xx-o ..\output\stm32l4xx_hal_pwr.o --omf_browse ..\output\stm32l4xx_hal_pwr.crf --depend ..\output\stm32l4xx_hal_pwr.d)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal.h)(0x634A4F4E)
+I (..\CORE\stm32l4xx_hal_conf.h)(0x634A4F04)
+I (..\USER\main.h)(0x634A4EF4)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_rcc.h)(0x634A4F3E)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_def.h)(0x634A4F4A)
+I (..\CORE\stm32l4xx.h)(0x634A4F06)
+F (..\STM32L4xx_HAL_Driver\Src\stm32l4xx_hal_pwr_ex.c)(0x634A4F1E)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\Hardware -I ..\ADS129x -I ..\FATFS\exfuns -I ..\FATFS\src -I ..\FATFS\src\option -I ..\STM32L4xx_HAL_Driver\Inc -I ..\STM32L4xx_HAL_Driver\Inc\Legacy -I ..\STM32L4xx_HAL_Driver\Src -I ..\STM32L4xx_HAL_Driver\Src\Legacy -I ..\APP-IF:\KEIL5\packs\Keil\STM32L4xx_DFP\3.1.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="539" -DSTM32L432xx -DUSE_HAL_DRIVER -DSTM32L432xx-o ..\output\stm32l4xx_hal_pwr_ex.o --omf_browse ..\output\stm32l4xx_hal_pwr_ex.crf --depend ..\output\stm32l4xx_hal_pwr_ex.d)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal.h)(0x634A4F4E)
+I (..\CORE\stm32l4xx_hal_conf.h)(0x634A4F04)
+I (..\USER\main.h)(0x634A4EF4)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_rcc.h)(0x634A4F3E)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_def.h)(0x634A4F4A)
+I (..\CORE\stm32l4xx.h)(0x634A4F06)
+F (..\STM32L4xx_HAL_Driver\Src\stm32l4xx_hal_rcc.c)(0x634A4F1C)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\Hardware -I ..\ADS129x -I ..\FATFS\exfuns -I ..\FATFS\src -I ..\FATFS\src\option -I ..\STM32L4xx_HAL_Driver\Inc -I ..\STM32L4xx_HAL_Driver\Inc\Legacy -I ..\STM32L4xx_HAL_Driver\Src -I ..\STM32L4xx_HAL_Driver\Src\Legacy -I ..\APP-IF:\KEIL5\packs\Keil\STM32L4xx_DFP\3.1.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="539" -DSTM32L432xx -DUSE_HAL_DRIVER -DSTM32L432xx-o ..\output\stm32l4xx_hal_rcc.o --omf_browse ..\output\stm32l4xx_hal_rcc.crf --depend ..\output\stm32l4xx_hal_rcc.d)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal.h)(0x634A4F4E)
+I (..\CORE\stm32l4xx_hal_conf.h)(0x634A4F04)
+I (..\USER\main.h)(0x634A4EF4)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_rcc.h)(0x634A4F3E)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_def.h)(0x634A4F4A)
+I (..\CORE\stm32l4xx.h)(0x634A4F06)
+F (..\STM32L4xx_HAL_Driver\Src\stm32l4xx_hal_rcc_ex.c)(0x634A4F1C)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\Hardware -I ..\ADS129x -I ..\FATFS\exfuns -I ..\FATFS\src -I ..\FATFS\src\option -I ..\STM32L4xx_HAL_Driver\Inc -I ..\STM32L4xx_HAL_Driver\Inc\Legacy -I ..\STM32L4xx_HAL_Driver\Src -I ..\STM32L4xx_HAL_Driver\Src\Legacy -I ..\APP-IF:\KEIL5\packs\Keil\STM32L4xx_DFP\3.1.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="539" -DSTM32L432xx -DUSE_HAL_DRIVER -DSTM32L432xx-o ..\output\stm32l4xx_hal_rcc_ex.o --omf_browse ..\output\stm32l4xx_hal_rcc_ex.crf --depend ..\output\stm32l4xx_hal_rcc_ex.d)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal.h)(0x634A4F4E)
+I (..\CORE\stm32l4xx_hal_conf.h)(0x634A4F04)
+I (..\USER\main.h)(0x634A4EF4)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_rcc.h)(0x634A4F3E)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_def.h)(0x634A4F4A)
+I (..\CORE\stm32l4xx.h)(0x634A4F06)
+F (..\STM32L4xx_HAL_Driver\Src\stm32l4xx_hal_uart.c)(0x634A4F14)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\Hardware -I ..\ADS129x -I ..\FATFS\exfuns -I ..\FATFS\src -I ..\FATFS\src\option -I ..\STM32L4xx_HAL_Driver\Inc -I ..\STM32L4xx_HAL_Driver\Inc\Legacy -I ..\STM32L4xx_HAL_Driver\Src -I ..\STM32L4xx_HAL_Driver\Src\Legacy -I ..\APP-IF:\KEIL5\packs\Keil\STM32L4xx_DFP\3.1.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="539" -DSTM32L432xx -DUSE_HAL_DRIVER -DSTM32L432xx-o ..\output\stm32l4xx_hal_uart.o --omf_browse ..\output\stm32l4xx_hal_uart.crf --depend ..\output\stm32l4xx_hal_uart.d)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal.h)(0x634A4F4E)
+I (..\CORE\stm32l4xx_hal_conf.h)(0x634A4F04)
+I (..\USER\main.h)(0x634A4EF4)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_rcc.h)(0x634A4F3E)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_def.h)(0x634A4F4A)
+I (..\CORE\stm32l4xx.h)(0x634A4F06)
+F (..\STM32L4xx_HAL_Driver\Src\stm32l4xx_hal_uart_ex.c)(0x634A4F14)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\Hardware -I ..\ADS129x -I ..\FATFS\exfuns -I ..\FATFS\src -I ..\FATFS\src\option -I ..\STM32L4xx_HAL_Driver\Inc -I ..\STM32L4xx_HAL_Driver\Inc\Legacy -I ..\STM32L4xx_HAL_Driver\Src -I ..\STM32L4xx_HAL_Driver\Src\Legacy -I ..\APP-IF:\KEIL5\packs\Keil\STM32L4xx_DFP\3.1.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="539" -DSTM32L432xx -DUSE_HAL_DRIVER -DSTM32L432xx-o ..\output\stm32l4xx_hal_uart_ex.o --omf_browse ..\output\stm32l4xx_hal_uart_ex.crf --depend ..\output\stm32l4xx_hal_uart_ex.d)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal.h)(0x634A4F4E)
+I (..\CORE\stm32l4xx_hal_conf.h)(0x634A4F04)
+I (..\USER\main.h)(0x634A4EF4)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_rcc.h)(0x634A4F3E)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_def.h)(0x634A4F4A)
+I (..\CORE\stm32l4xx.h)(0x634A4F06)
+F (..\STM32L4xx_HAL_Driver\Src\stm32l4xx_hal_usart.c)(0x634A4F12)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\Hardware -I ..\ADS129x -I ..\FATFS\exfuns -I ..\FATFS\src -I ..\FATFS\src\option -I ..\STM32L4xx_HAL_Driver\Inc -I ..\STM32L4xx_HAL_Driver\Inc\Legacy -I ..\STM32L4xx_HAL_Driver\Src -I ..\STM32L4xx_HAL_Driver\Src\Legacy -I ..\APP-IF:\KEIL5\packs\Keil\STM32L4xx_DFP\3.1.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="539" -DSTM32L432xx -DUSE_HAL_DRIVER -DSTM32L432xx-o ..\output\stm32l4xx_hal_usart.o --omf_browse ..\output\stm32l4xx_hal_usart.crf --depend ..\output\stm32l4xx_hal_usart.d)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal.h)(0x634A4F4E)
+I (..\CORE\stm32l4xx_hal_conf.h)(0x634A4F04)
+I (..\USER\main.h)(0x634A4EF4)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_rcc.h)(0x634A4F3E)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_def.h)(0x634A4F4A)
+I (..\CORE\stm32l4xx.h)(0x634A4F06)
+F (..\STM32L4xx_HAL_Driver\Src\stm32l4xx_hal_usart_ex.c)(0x634A4F12)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\Hardware -I ..\ADS129x -I ..\FATFS\exfuns -I ..\FATFS\src -I ..\FATFS\src\option -I ..\STM32L4xx_HAL_Driver\Inc -I ..\STM32L4xx_HAL_Driver\Inc\Legacy -I ..\STM32L4xx_HAL_Driver\Src -I ..\STM32L4xx_HAL_Driver\Src\Legacy -I ..\APP-IF:\KEIL5\packs\Keil\STM32L4xx_DFP\3.1.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="539" -DSTM32L432xx -DUSE_HAL_DRIVER -DSTM32L432xx-o ..\output\stm32l4xx_hal_usart_ex.o --omf_browse ..\output\stm32l4xx_hal_usart_ex.crf --depend ..\output\stm32l4xx_hal_usart_ex.d)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal.h)(0x634A4F4E)
+I (..\CORE\stm32l4xx_hal_conf.h)(0x634A4F04)
+I (..\USER\main.h)(0x634A4EF4)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_rcc.h)(0x634A4F3E)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_def.h)(0x634A4F4A)
+I (..\CORE\stm32l4xx.h)(0x634A4F06)
+F (..\STM32L4xx_HAL_Driver\Src\stm32l4xx_hal_dma.c)(0x634A4F28)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\Hardware -I ..\ADS129x -I ..\FATFS\exfuns -I ..\FATFS\src -I ..\FATFS\src\option -I ..\STM32L4xx_HAL_Driver\Inc -I ..\STM32L4xx_HAL_Driver\Inc\Legacy -I ..\STM32L4xx_HAL_Driver\Src -I ..\STM32L4xx_HAL_Driver\Src\Legacy -I ..\APP-IF:\KEIL5\packs\Keil\STM32L4xx_DFP\3.1.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="539" -DSTM32L432xx -DUSE_HAL_DRIVER -DSTM32L432xx-o ..\output\stm32l4xx_hal_dma.o --omf_browse ..\output\stm32l4xx_hal_dma.crf --depend ..\output\stm32l4xx_hal_dma.d)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal.h)(0x634A4F4E)
+I (..\CORE\stm32l4xx_hal_conf.h)(0x634A4F04)
+I (..\USER\main.h)(0x634A4EF4)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_rcc.h)(0x634A4F3E)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_def.h)(0x634A4F4A)
+I (..\CORE\stm32l4xx.h)(0x634A4F06)
+F (..\STM32L4xx_HAL_Driver\Src\stm32l4xx_hal_dma_ex.c)(0x634A4F26)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\Hardware -I ..\ADS129x -I ..\FATFS\exfuns -I ..\FATFS\src -I ..\FATFS\src\option -I ..\STM32L4xx_HAL_Driver\Inc -I ..\STM32L4xx_HAL_Driver\Inc\Legacy -I ..\STM32L4xx_HAL_Driver\Src -I ..\STM32L4xx_HAL_Driver\Src\Legacy -I ..\APP-IF:\KEIL5\packs\Keil\STM32L4xx_DFP\3.1.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="539" -DSTM32L432xx -DUSE_HAL_DRIVER -DSTM32L432xx-o ..\output\stm32l4xx_hal_dma_ex.o --omf_browse ..\output\stm32l4xx_hal_dma_ex.crf --depend ..\output\stm32l4xx_hal_dma_ex.d)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal.h)(0x634A4F4E)
+I (..\CORE\stm32l4xx_hal_conf.h)(0x634A4F04)
+I (..\USER\main.h)(0x634A4EF4)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_rcc.h)(0x634A4F3E)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_def.h)(0x634A4F4A)
+I (..\CORE\stm32l4xx.h)(0x634A4F06)
+F (..\STM32L4xx_HAL_Driver\Src\stm32l4xx_hal_tim.c)(0x634A4F16)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\Hardware -I ..\ADS129x -I ..\FATFS\exfuns -I ..\FATFS\src -I ..\FATFS\src\option -I ..\STM32L4xx_HAL_Driver\Inc -I ..\STM32L4xx_HAL_Driver\Inc\Legacy -I ..\STM32L4xx_HAL_Driver\Src -I ..\STM32L4xx_HAL_Driver\Src\Legacy -I ..\APP-IF:\KEIL5\packs\Keil\STM32L4xx_DFP\3.1.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="539" -DSTM32L432xx -DUSE_HAL_DRIVER -DSTM32L432xx-o ..\output\stm32l4xx_hal_tim.o --omf_browse ..\output\stm32l4xx_hal_tim.crf --depend ..\output\stm32l4xx_hal_tim.d)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal.h)(0x634A4F4E)
+I (..\CORE\stm32l4xx_hal_conf.h)(0x634A4F04)
+I (..\USER\main.h)(0x634A4EF4)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_rcc.h)(0x634A4F3E)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_def.h)(0x634A4F4A)
+I (..\CORE\stm32l4xx.h)(0x634A4F06)
+F (..\STM32L4xx_HAL_Driver\Src\stm32l4xx_hal_tim_ex.c)(0x634A4F14)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\Hardware -I ..\ADS129x -I ..\FATFS\exfuns -I ..\FATFS\src -I ..\FATFS\src\option -I ..\STM32L4xx_HAL_Driver\Inc -I ..\STM32L4xx_HAL_Driver\Inc\Legacy -I ..\STM32L4xx_HAL_Driver\Src -I ..\STM32L4xx_HAL_Driver\Src\Legacy -I ..\APP-IF:\KEIL5\packs\Keil\STM32L4xx_DFP\3.1.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="539" -DSTM32L432xx -DUSE_HAL_DRIVER -DSTM32L432xx-o ..\output\stm32l4xx_hal_tim_ex.o --omf_browse ..\output\stm32l4xx_hal_tim_ex.crf --depend ..\output\stm32l4xx_hal_tim_ex.d)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal.h)(0x634A4F4E)
+I (..\CORE\stm32l4xx_hal_conf.h)(0x634A4F04)
+I (..\USER\main.h)(0x634A4EF4)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_rcc.h)(0x634A4F3E)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_def.h)(0x634A4F4A)
+I (..\CORE\stm32l4xx.h)(0x634A4F06)
+F (..\STM32L4xx_HAL_Driver\Src\stm32l4xx_hal_adc.c)(0x634A4F2C)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\Hardware -I ..\ADS129x -I ..\FATFS\exfuns -I ..\FATFS\src -I ..\FATFS\src\option -I ..\STM32L4xx_HAL_Driver\Inc -I ..\STM32L4xx_HAL_Driver\Inc\Legacy -I ..\STM32L4xx_HAL_Driver\Src -I ..\STM32L4xx_HAL_Driver\Src\Legacy -I ..\APP-IF:\KEIL5\packs\Keil\STM32L4xx_DFP\3.1.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="539" -DSTM32L432xx -DUSE_HAL_DRIVER -DSTM32L432xx-o ..\output\stm32l4xx_hal_adc.o --omf_browse ..\output\stm32l4xx_hal_adc.crf --depend ..\output\stm32l4xx_hal_adc.d)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal.h)(0x634A4F4E)
+I (..\CORE\stm32l4xx_hal_conf.h)(0x634A4F04)
+I (..\USER\main.h)(0x634A4EF4)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_rcc.h)(0x634A4F3E)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_def.h)(0x634A4F4A)
+I (..\CORE\stm32l4xx.h)(0x634A4F06)
+F (..\STM32L4xx_HAL_Driver\Src\stm32l4xx_hal_adc_ex.c)(0x634A4F2C)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\Hardware -I ..\ADS129x -I ..\FATFS\exfuns -I ..\FATFS\src -I ..\FATFS\src\option -I ..\STM32L4xx_HAL_Driver\Inc -I ..\STM32L4xx_HAL_Driver\Inc\Legacy -I ..\STM32L4xx_HAL_Driver\Src -I ..\STM32L4xx_HAL_Driver\Src\Legacy -I ..\APP-IF:\KEIL5\packs\Keil\STM32L4xx_DFP\3.1.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="539" -DSTM32L432xx -DUSE_HAL_DRIVER -DSTM32L432xx-o ..\output\stm32l4xx_hal_adc_ex.o --omf_browse ..\output\stm32l4xx_hal_adc_ex.crf --depend ..\output\stm32l4xx_hal_adc_ex.d)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal.h)(0x634A4F4E)
+I (..\CORE\stm32l4xx_hal_conf.h)(0x634A4F04)
+I (..\USER\main.h)(0x634A4EF4)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_rcc.h)(0x634A4F3E)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_def.h)(0x634A4F4A)
+I (..\CORE\stm32l4xx.h)(0x634A4F06)
+F (..\STM32L4xx_HAL_Driver\Src\stm32l4xx_hal_spi.c)(0x634A4F1A)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\Hardware -I ..\ADS129x -I ..\FATFS\exfuns -I ..\FATFS\src -I ..\FATFS\src\option -I ..\STM32L4xx_HAL_Driver\Inc -I ..\STM32L4xx_HAL_Driver\Inc\Legacy -I ..\STM32L4xx_HAL_Driver\Src -I ..\STM32L4xx_HAL_Driver\Src\Legacy -I ..\APP-IF:\KEIL5\packs\Keil\STM32L4xx_DFP\3.1.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="539" -DSTM32L432xx -DUSE_HAL_DRIVER -DSTM32L432xx-o ..\output\stm32l4xx_hal_spi.o --omf_browse ..\output\stm32l4xx_hal_spi.crf --depend ..\output\stm32l4xx_hal_spi.d)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal.h)(0x634A4F4E)
+I (..\CORE\stm32l4xx_hal_conf.h)(0x634A4F04)
+I (..\USER\main.h)(0x634A4EF4)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_rcc.h)(0x634A4F3E)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_def.h)(0x634A4F4A)
+I (..\CORE\stm32l4xx.h)(0x634A4F06)
+F (..\STM32L4xx_HAL_Driver\Src\stm32l4xx_hal_spi_ex.c)(0x634A4F18)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\Hardware -I ..\ADS129x -I ..\FATFS\exfuns -I ..\FATFS\src -I ..\FATFS\src\option -I ..\STM32L4xx_HAL_Driver\Inc -I ..\STM32L4xx_HAL_Driver\Inc\Legacy -I ..\STM32L4xx_HAL_Driver\Src -I ..\STM32L4xx_HAL_Driver\Src\Legacy -I ..\APP-IF:\KEIL5\packs\Keil\STM32L4xx_DFP\3.1.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="539" -DSTM32L432xx -DUSE_HAL_DRIVER -DSTM32L432xx-o ..\output\stm32l4xx_hal_spi_ex.o --omf_browse ..\output\stm32l4xx_hal_spi_ex.crf --depend ..\output\stm32l4xx_hal_spi_ex.d)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal.h)(0x634A4F4E)
+I (..\CORE\stm32l4xx_hal_conf.h)(0x634A4F04)
+I (..\USER\main.h)(0x634A4EF4)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_rcc.h)(0x634A4F3E)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_def.h)(0x634A4F4A)
+I (..\CORE\stm32l4xx.h)(0x634A4F06)
+F (..\STM32L4xx_HAL_Driver\Src\stm32l4xx_hal_rtc.c)(0x634A4F1C)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\Hardware -I ..\ADS129x -I ..\FATFS\exfuns -I ..\FATFS\src -I ..\FATFS\src\option -I ..\STM32L4xx_HAL_Driver\Inc -I ..\STM32L4xx_HAL_Driver\Inc\Legacy -I ..\STM32L4xx_HAL_Driver\Src -I ..\STM32L4xx_HAL_Driver\Src\Legacy -I ..\APP-IF:\KEIL5\packs\Keil\STM32L4xx_DFP\3.1.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="539" -DSTM32L432xx -DUSE_HAL_DRIVER -DSTM32L432xx-o ..\output\stm32l4xx_hal_rtc.o --omf_browse ..\output\stm32l4xx_hal_rtc.crf --depend ..\output\stm32l4xx_hal_rtc.d)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal.h)(0x634A4F4E)
+I (..\CORE\stm32l4xx_hal_conf.h)(0x634A4F04)
+I (..\USER\main.h)(0x634A4EF4)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_rcc.h)(0x634A4F3E)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_def.h)(0x634A4F4A)
+I (..\CORE\stm32l4xx.h)(0x634A4F06)
+F (..\STM32L4xx_HAL_Driver\Src\stm32l4xx_hal_rtc_ex.c)(0x634A4F1C)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\Hardware -I ..\ADS129x -I ..\FATFS\exfuns -I ..\FATFS\src -I ..\FATFS\src\option -I ..\STM32L4xx_HAL_Driver\Inc -I ..\STM32L4xx_HAL_Driver\Inc\Legacy -I ..\STM32L4xx_HAL_Driver\Src -I ..\STM32L4xx_HAL_Driver\Src\Legacy -I ..\APP-IF:\KEIL5\packs\Keil\STM32L4xx_DFP\3.1.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="539" -DSTM32L432xx -DUSE_HAL_DRIVER -DSTM32L432xx-o ..\output\stm32l4xx_hal_rtc_ex.o --omf_browse ..\output\stm32l4xx_hal_rtc_ex.crf --depend ..\output\stm32l4xx_hal_rtc_ex.d)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal.h)(0x634A4F4E)
+I (..\CORE\stm32l4xx_hal_conf.h)(0x634A4F04)
+I (..\USER\main.h)(0x634A4EF4)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_rcc.h)(0x634A4F3E)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_def.h)(0x634A4F4A)
+I (..\CORE\stm32l4xx.h)(0x634A4F06)
+F (..\STM32L4xx_HAL_Driver\Src\stm32l4xx_hal_wwdg.c)(0x634A4F12)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\Hardware -I ..\ADS129x -I ..\FATFS\exfuns -I ..\FATFS\src -I ..\FATFS\src\option -I ..\STM32L4xx_HAL_Driver\Inc -I ..\STM32L4xx_HAL_Driver\Inc\Legacy -I ..\STM32L4xx_HAL_Driver\Src -I ..\STM32L4xx_HAL_Driver\Src\Legacy -I ..\APP-IF:\KEIL5\packs\Keil\STM32L4xx_DFP\3.1.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="539" -DSTM32L432xx -DUSE_HAL_DRIVER -DSTM32L432xx-o ..\output\stm32l4xx_hal_wwdg.o --omf_browse ..\output\stm32l4xx_hal_wwdg.crf --depend ..\output\stm32l4xx_hal_wwdg.d)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal.h)(0x634A4F4E)
+I (..\CORE\stm32l4xx_hal_conf.h)(0x634A4F04)
+I (..\USER\main.h)(0x634A4EF4)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_rcc.h)(0x634A4F3E)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_def.h)(0x634A4F4A)
+I (..\CORE\stm32l4xx.h)(0x634A4F06)
+F (..\CORE\stm32l4xx_hal_conf.h)(0x634A4F04)()
+F (..\CORE\system_stm32l4xx.c)(0x634A4F04)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\Hardware -I ..\ADS129x -I ..\FATFS\exfuns -I ..\FATFS\src -I ..\FATFS\src\option -I ..\STM32L4xx_HAL_Driver\Inc -I ..\STM32L4xx_HAL_Driver\Inc\Legacy -I ..\STM32L4xx_HAL_Driver\Src -I ..\STM32L4xx_HAL_Driver\Src\Legacy -I ..\APP-IF:\KEIL5\packs\Keil\STM32L4xx_DFP\3.1.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="539" -DSTM32L432xx -DUSE_HAL_DRIVER -DSTM32L432xx-o ..\output\system_stm32l4xx.o --omf_browse ..\output\system_stm32l4xx.crf --depend ..\output\system_stm32l4xx.d)
+I (..\CORE\stm32l4xx.h)(0x634A4F06)
+F (..\CORE\stm32l4xx_it.c)(0x634A4F04)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\Hardware -I ..\ADS129x -I ..\FATFS\exfuns -I ..\FATFS\src -I ..\FATFS\src\option -I ..\STM32L4xx_HAL_Driver\Inc -I ..\STM32L4xx_HAL_Driver\Inc\Legacy -I ..\STM32L4xx_HAL_Driver\Src -I ..\STM32L4xx_HAL_Driver\Src\Legacy -I ..\APP-IF:\KEIL5\packs\Keil\STM32L4xx_DFP\3.1.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="539" -DSTM32L432xx -DUSE_HAL_DRIVER -DSTM32L432xx-o ..\output\stm32l4xx_it.o --omf_browse ..\output\stm32l4xx_it.crf --depend ..\output\stm32l4xx_it.d)
+I (..\USER\main.h)(0x634A4EF4)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal.h)(0x634A4F4E)
+I (..\CORE\stm32l4xx_hal_conf.h)(0x634A4F04)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_rcc.h)(0x634A4F3E)
+I (..\STM32L4xx_HAL_Driver\Inc\stm32l4xx_hal_def.h)(0x634A4F4A)
+I (..\CORE\stm32l4xx.h)(0x634A4F06)
+F (..\CORE\startup_stm32l432xx.s)(0x634A4F06)(--cpu Cortex-M4.fp.sp -g --apcs=interwork --pd "__MICROLIB SETA 1"-IF:\KEIL5\packs\Keil\STM32L4xx_DFP\3.1.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include--pd "__UVISION_VERSION SETA 539" --pd "STM32L432xx SETA 1"--list ..\system\startup_stm32l432xx.lst --xref -o ..\output\startup_stm32l432xx.o --depend ..\output\startup_stm32l432xx.d)
+F (..\Hardware\sys.c)(0x648745E2)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\Hardware -I ..\ADS129x -I ..\FATFS\exfuns -I ..\FATFS\src -I ..\FATFS\src\option -I ..\STM32L4xx_HAL_Driver\Inc -I ..\STM32L4xx_HAL_Driver\Inc\Legacy -I ..\STM32L4xx_HAL_Driver\Src -I ..\STM32L4xx_HAL_Driver\Src\Legacy -I ..\APP-IF:\KEIL5\packs\Keil\STM32L4xx_DFP\3.1.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="539" -DSTM32L432xx -DUSE_HAL_DRIVER -DSTM32L432xx-o ..\output\sys.o --omf_browse ..\output\sys.crf --depend ..\output\sys.d)
+I (..\Hardware\sys.h)(0x68D257C2)
+I (..\CORE\stm32l4xx.h)(0x634A4F06)
+F (..\Hardware\delay.c)(0x634A4F00)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\Hardware -I ..\ADS129x -I ..\FATFS\exfuns -I ..\FATFS\src -I ..\FATFS\src\option -I ..\STM32L4xx_HAL_Driver\Inc -I ..\STM32L4xx_HAL_Driver\Inc\Legacy -I ..\STM32L4xx_HAL_Driver\Src -I ..\STM32L4xx_HAL_Driver\Src\Legacy -I ..\APP-IF:\KEIL5\packs\Keil\STM32L4xx_DFP\3.1.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="539" -DSTM32L432xx -DUSE_HAL_DRIVER -DSTM32L432xx-o ..\output\delay.o --omf_browse ..\output\delay.crf --depend ..\output\delay.d)
+I (..\Hardware\delay.h)(0x634A4F00)
+I (..\Hardware\sys.h)(0x68D257C2)
+I (..\CORE\stm32l4xx.h)(0x634A4F06)
+F (..\Hardware\dma.c)(0x68D2A26D)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\Hardware -I ..\ADS129x -I ..\FATFS\exfuns -I ..\FATFS\src -I ..\FATFS\src\option -I ..\STM32L4xx_HAL_Driver\Inc -I ..\STM32L4xx_HAL_Driver\Inc\Legacy -I ..\STM32L4xx_HAL_Driver\Src -I ..\STM32L4xx_HAL_Driver\Src\Legacy -I ..\APP-IF:\KEIL5\packs\Keil\STM32L4xx_DFP\3.1.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="539" -DSTM32L432xx -DUSE_HAL_DRIVER -DSTM32L432xx-o ..\output\dma.o --omf_browse ..\output\dma.crf --depend ..\output\dma.d)
+I (..\Hardware\dma.h)(0x634A4F00)
+I (..\Hardware\sys.h)(0x68D257C2)
+I (..\CORE\stm32l4xx.h)(0x634A4F06)
+F (..\Hardware\Timer.c)(0x667E4C8A)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\Hardware -I ..\ADS129x -I ..\FATFS\exfuns -I ..\FATFS\src -I ..\FATFS\src\option -I ..\STM32L4xx_HAL_Driver\Inc -I ..\STM32L4xx_HAL_Driver\Inc\Legacy -I ..\STM32L4xx_HAL_Driver\Src -I ..\STM32L4xx_HAL_Driver\Src\Legacy -I ..\APP-IF:\KEIL5\packs\Keil\STM32L4xx_DFP\3.1.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="539" -DSTM32L432xx -DUSE_HAL_DRIVER -DSTM32L432xx-o ..\output\timer.o --omf_browse ..\output\timer.crf --depend ..\output\timer.d)
+I (..\Hardware\Timer.h)(0x6488072E)
+I (..\Hardware\sys.h)(0x68D257C2)
+I (..\CORE\stm32l4xx.h)(0x634A4F06)
+F (..\Hardware\adc.c)(0x68D2A265)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\Hardware -I ..\ADS129x -I ..\FATFS\exfuns -I ..\FATFS\src -I ..\FATFS\src\option -I ..\STM32L4xx_HAL_Driver\Inc -I ..\STM32L4xx_HAL_Driver\Inc\Legacy -I ..\STM32L4xx_HAL_Driver\Src -I ..\STM32L4xx_HAL_Driver\Src\Legacy -I ..\APP-IF:\KEIL5\packs\Keil\STM32L4xx_DFP\3.1.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="539" -DSTM32L432xx -DUSE_HAL_DRIVER -DSTM32L432xx-o ..\output\adc.o --omf_browse ..\output\adc.crf --depend ..\output\adc.d)
+I (..\Hardware\adc.h)(0x66042EF6)
+I (..\Hardware\sys.h)(0x68D257C2)
+I (..\CORE\stm32l4xx.h)(0x634A4F06)
+F (..\Hardware\usart.c)(0x68D2A26D)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\Hardware -I ..\ADS129x -I ..\FATFS\exfuns -I ..\FATFS\src -I ..\FATFS\src\option -I ..\STM32L4xx_HAL_Driver\Inc -I ..\STM32L4xx_HAL_Driver\Inc\Legacy -I ..\STM32L4xx_HAL_Driver\Src -I ..\STM32L4xx_HAL_Driver\Src\Legacy -I ..\APP-IF:\KEIL5\packs\Keil\STM32L4xx_DFP\3.1.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="539" -DSTM32L432xx -DUSE_HAL_DRIVER -DSTM32L432xx-o ..\output\usart.o --omf_browse ..\output\usart.crf --depend ..\output\usart.d)
+I (..\Hardware\usart.h)(0x64874936)
+I (..\Hardware\sys.h)(0x68D257C2)
+I (..\CORE\stm32l4xx.h)(0x634A4F06)
+F (..\Hardware\led.c)(0x6487521E)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\Hardware -I ..\ADS129x -I ..\FATFS\exfuns -I ..\FATFS\src -I ..\FATFS\src\option -I ..\STM32L4xx_HAL_Driver\Inc -I ..\STM32L4xx_HAL_Driver\Inc\Legacy -I ..\STM32L4xx_HAL_Driver\Src -I ..\STM32L4xx_HAL_Driver\Src\Legacy -I ..\APP-IF:\KEIL5\packs\Keil\STM32L4xx_DFP\3.1.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="539" -DSTM32L432xx -DUSE_HAL_DRIVER -DSTM32L432xx-o ..\output\led.o --omf_browse ..\output\led.crf --depend ..\output\led.d)
+I (..\Hardware\led.h)(0x68D257C2)
+I (..\Hardware\sys.h)(0x68D257C2)
+I (..\CORE\stm32l4xx.h)(0x634A4F06)
+F (..\Hardware\key.c)(0x6487522C)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\Hardware -I ..\ADS129x -I ..\FATFS\exfuns -I ..\FATFS\src -I ..\FATFS\src\option -I ..\STM32L4xx_HAL_Driver\Inc -I ..\STM32L4xx_HAL_Driver\Inc\Legacy -I ..\STM32L4xx_HAL_Driver\Src -I ..\STM32L4xx_HAL_Driver\Src\Legacy -I ..\APP-IF:\KEIL5\packs\Keil\STM32L4xx_DFP\3.1.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="539" -DSTM32L432xx -DUSE_HAL_DRIVER -DSTM32L432xx-o ..\output\key.o --omf_browse ..\output\key.crf --depend ..\output\key.d)
+I (..\Hardware\key.h)(0x68D257C1)
+I (..\Hardware\sys.h)(0x68D257C2)
+I (..\CORE\stm32l4xx.h)(0x634A4F06)
+F (..\Hardware\hc05.c)(0x68D257C0)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\Hardware -I ..\ADS129x -I ..\FATFS\exfuns -I ..\FATFS\src -I ..\FATFS\src\option -I ..\STM32L4xx_HAL_Driver\Inc -I ..\STM32L4xx_HAL_Driver\Inc\Legacy -I ..\STM32L4xx_HAL_Driver\Src -I ..\STM32L4xx_HAL_Driver\Src\Legacy -I ..\APP-IF:\KEIL5\packs\Keil\STM32L4xx_DFP\3.1.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="539" -DSTM32L432xx -DUSE_HAL_DRIVER -DSTM32L432xx-o ..\output\hc05.o --omf_browse ..\output\hc05.crf --depend ..\output\hc05.d)
+I (..\Hardware\hc05.h)(0x63E10160)
+I (..\Hardware\sys.h)(0x68D257C2)
+I (..\CORE\stm32l4xx.h)(0x634A4F06)
+F (.\pipe.c)(0x68D24FA5)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\Hardware -I ..\ADS129x -I ..\FATFS\exfuns -I ..\FATFS\src -I ..\FATFS\src\option -I ..\STM32L4xx_HAL_Driver\Inc -I ..\STM32L4xx_HAL_Driver\Inc\Legacy -I ..\STM32L4xx_HAL_Driver\Src -I ..\STM32L4xx_HAL_Driver\Src\Legacy -I ..\APP-IF:\KEIL5\packs\Keil\STM32L4xx_DFP\3.1.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="539" -DSTM32L432xx -DUSE_HAL_DRIVER -DSTM32L432xx-o ..\output\pipe.o --omf_browse ..\output\pipe.crf --depend ..\output\pipe.d)
+I (pipe.h)(0x68D257C1)
+I (F:\KEIL5\ARM\ARM_Compiler_5.06u7\include\stdint.h)(0x5E8E3CC2)
+I (F:\KEIL5\ARM\ARM_Compiler_5.06u7\include\stdbool.h)(0x5E8E3CC2)
+I (..\Hardware\hrbr.h)(0x68D24FCC)
+I (F:\KEIL5\ARM\ARM_Compiler_5.06u7\include\string.h)(0x5E8E3CC2)
+F (.\pipe.h)(0x68D257C1)()
+F (..\Hardware\hrbr.c)(0x68D24FCA)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\Hardware -I ..\ADS129x -I ..\FATFS\exfuns -I ..\FATFS\src -I ..\FATFS\src\option -I ..\STM32L4xx_HAL_Driver\Inc -I ..\STM32L4xx_HAL_Driver\Inc\Legacy -I ..\STM32L4xx_HAL_Driver\Src -I ..\STM32L4xx_HAL_Driver\Src\Legacy -I ..\APP-IF:\KEIL5\packs\Keil\STM32L4xx_DFP\3.1.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="539" -DSTM32L432xx -DUSE_HAL_DRIVER -DSTM32L432xx-o ..\output\hrbr.o --omf_browse ..\output\hrbr.crf --depend ..\output\hrbr.d)
+I (..\Hardware\hrbr.h)(0x68D24FCC)
+I (F:\KEIL5\ARM\ARM_Compiler_5.06u7\include\stdint.h)(0x5E8E3CC2)
+I (F:\KEIL5\ARM\ARM_Compiler_5.06u7\include\stdbool.h)(0x5E8E3CC2)
+F (..\Hardware\hrbr.h)(0x68D24FCC)()
+F (..\Hardware\Heart_Rate_Extraction.c)(0x68D2A58A)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\Hardware -I ..\ADS129x -I ..\FATFS\exfuns -I ..\FATFS\src -I ..\FATFS\src\option -I ..\STM32L4xx_HAL_Driver\Inc -I ..\STM32L4xx_HAL_Driver\Inc\Legacy -I ..\STM32L4xx_HAL_Driver\Src -I ..\STM32L4xx_HAL_Driver\Src\Legacy -I ..\APP-IF:\KEIL5\packs\Keil\STM32L4xx_DFP\3.1.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="539" -DSTM32L432xx -DUSE_HAL_DRIVER -DSTM32L432xx-o ..\output\heart_rate_extraction.o --omf_browse ..\output\heart_rate_extraction.crf --depend ..\output\heart_rate_extraction.d)
+I (..\Hardware\Heart_Rate_Extraction.h)(0x68D2A58C)
+I (F:\KEIL5\ARM\ARM_Compiler_5.06u7\include\stdint.h)(0x5E8E3CC2)
+I (F:\KEIL5\ARM\ARM_Compiler_5.06u7\include\stdbool.h)(0x5E8E3CC2)
+F (..\Hardware\Heart_Rate_Extraction.h)(0x68D2A58C)()
+F (.\main.c)(0x68D257C3)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\Hardware -I ..\ADS129x -I ..\FATFS\exfuns -I ..\FATFS\src -I ..\FATFS\src\option -I ..\STM32L4xx_HAL_Driver\Inc -I ..\STM32L4xx_HAL_Driver\Inc\Legacy -I ..\STM32L4xx_HAL_Driver\Src -I ..\STM32L4xx_HAL_Driver\Src\Legacy -I ..\APP-IF:\KEIL5\packs\Keil\STM32L4xx_DFP\3.1.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="539" -DSTM32L432xx -DUSE_HAL_DRIVER -DSTM32L432xx-o ..\output\main.o --omf_browse ..\output\main.crf --depend ..\output\main.d)
+I (..\Hardware\sys.h)(0x68D257C2)
+I (..\CORE\stm32l4xx.h)(0x634A4F06)
+F (..\APP\myLinklist.c)(0x68D257C2)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\Hardware -I ..\ADS129x -I ..\FATFS\exfuns -I ..\FATFS\src -I ..\FATFS\src\option -I ..\STM32L4xx_HAL_Driver\Inc -I ..\STM32L4xx_HAL_Driver\Inc\Legacy -I ..\STM32L4xx_HAL_Driver\Src -I ..\STM32L4xx_HAL_Driver\Src\Legacy -I ..\APP-IF:\KEIL5\packs\Keil\STM32L4xx_DFP\3.1.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="539" -DSTM32L432xx -DUSE_HAL_DRIVER -DSTM32L432xx-o ..\output\mylinklist.o --omf_browse ..\output\mylinklist.crf --depend ..\output\mylinklist.d)
+I (..\APP\myLinklist.h)(0x645F9920)
+I (..\Hardware\sys.h)(0x68D257C2)
+I (..\CORE\stm32l4xx.h)(0x634A4F06)
+F (..\APP\myQueue.c)(0x648744F0)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\Hardware -I ..\ADS129x -I ..\FATFS\exfuns -I ..\FATFS\src -I ..\FATFS\src\option -I ..\STM32L4xx_HAL_Driver\Inc -I ..\STM32L4xx_HAL_Driver\Inc\Legacy -I ..\STM32L4xx_HAL_Driver\Src -I ..\STM32L4xx_HAL_Driver\Src\Legacy -I ..\APP-IF:\KEIL5\packs\Keil\STM32L4xx_DFP\3.1.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="539" -DSTM32L432xx -DUSE_HAL_DRIVER -DSTM32L432xx-o ..\output\myqueue.o --omf_browse ..\output\myqueue.crf --depend ..\output\myqueue.d)
+I (..\APP\myQueue.h)(0x634A4EFA)
+I (..\Hardware\sys.h)(0x68D257C2)
+I (..\CORE\stm32l4xx.h)(0x634A4F06)
+F (..\APP\myTransition.c)(0x64875EEA)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\Hardware -I ..\ADS129x -I ..\FATFS\exfuns -I ..\FATFS\src -I ..\FATFS\src\option -I ..\STM32L4xx_HAL_Driver\Inc -I ..\STM32L4xx_HAL_Driver\Inc\Legacy -I ..\STM32L4xx_HAL_Driver\Src -I ..\STM32L4xx_HAL_Driver\Src\Legacy -I ..\APP-IF:\KEIL5\packs\Keil\STM32L4xx_DFP\3.1.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="539" -DSTM32L432xx -DUSE_HAL_DRIVER -DSTM32L432xx-o ..\output\mytransition.o --omf_browse ..\output\mytransition.crf --depend ..\output\mytransition.d)
+I (..\APP\myTransition.h)(0x64875E9E)
+I (..\Hardware\sys.h)(0x68D257C2)
+I (..\CORE\stm32l4xx.h)(0x634A4F06)
+F (..\APP\myMalloc.c)(0x648744C2)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\Hardware -I ..\ADS129x -I ..\FATFS\exfuns -I ..\FATFS\src -I ..\FATFS\src\option -I ..\STM32L4xx_HAL_Driver\Inc -I ..\STM32L4xx_HAL_Driver\Inc\Legacy -I ..\STM32L4xx_HAL_Driver\Src -I ..\STM32L4xx_HAL_Driver\Src\Legacy -I ..\APP-IF:\KEIL5\packs\Keil\STM32L4xx_DFP\3.1.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="539" -DSTM32L432xx -DUSE_HAL_DRIVER -DSTM32L432xx-o ..\output\mymalloc.o --omf_browse ..\output\mymalloc.crf --depend ..\output\mymalloc.d)
+I (..\APP\myMalloc.h)(0x648744C2)
+I (..\Hardware\sys.h)(0x68D257C2)
+I (..\CORE\stm32l4xx.h)(0x634A4F06)
+F (..\APP\myProtocol.c)(0x667E4C8C)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\Hardware -I ..\ADS129x -I ..\FATFS\exfuns -I ..\FATFS\src -I ..\FATFS\src\option -I ..\STM32L4xx_HAL_Driver\Inc -I ..\STM32L4xx_HAL_Driver\Inc\Legacy -I ..\STM32L4xx_HAL_Driver\Src -I ..\STM32L4xx_HAL_Driver\Src\Legacy -I ..\APP-IF:\KEIL5\packs\Keil\STM32L4xx_DFP\3.1.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="539" -DSTM32L432xx -DUSE_HAL_DRIVER -DSTM32L432xx-o ..\output\myprotocol.o --omf_browse ..\output\myprotocol.crf --depend ..\output\myprotocol.d)
+I (..\APP\myProtocol.h)(0x64874D76)
+I (..\Hardware\sys.h)(0x68D257C2)
+I (..\CORE\stm32l4xx.h)(0x634A4F06)

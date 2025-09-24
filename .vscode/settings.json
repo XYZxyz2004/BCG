@@ -1,0 +1,17 @@
+{
+    "files.associations": {
+        "hrbr.h": "c",
+        "timer.h": "c",
+        "delay.h": "c",
+        "sys.h": "c",
+        "string.h": "c",
+        "math.h": "c",
+        "stdint.h": "c",
+        "heart_rate_extraction.h": "c",
+        "type_traits": "c",
+        "limits": "c",
+        "adc.h": "c",
+        "dma.h": "c",
+        "stdbool.h": "c"
+    }
+}
