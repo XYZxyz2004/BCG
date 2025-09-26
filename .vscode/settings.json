@@ -12,6 +12,7 @@
         "limits": "c",
         "adc.h": "c",
         "dma.h": "c",
-        "stdbool.h": "c"
+        "stdbool.h": "c",
+        "stdio.h": "c"
     }
 }

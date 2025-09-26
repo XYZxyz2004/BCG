@@ -1,9 +1,18 @@
 #include "Heart_Rate_Extraction.h"
 #include <math.h>
+#include <stdio.h>
 
 BCG_signal_t BCG_signal;
 vector_t x_vector[sample_count];
 static int32_t x_vector_count=0;
+
+// 定义Daubechies 5阶小波分解滤波器系数
+double db5Dec[] = 
+{0.035226291882104, 0.226065106569819, 0.751133908039070, 0.333606010401916, -0.097501605583124, -0.278801076583547, 0.093587134857602, 0.214121356227345};
+// 定义Daubechies 5阶小波重构滤波器系数
+double db5Rec[] = 
+{0.214121356227345, 0.093587134857602, -0.278801076583547, -0.097501605583124, 0.333606010401916, 0.751133908039070, 0.226065106569819, 0.035226291882104};
+
 //误差平方和计算
 double error_sum_calculation(double *input, int n,int m, double *coefficient)
 {
@@ -108,9 +117,110 @@ void fit_calculation(double *input, int n,int m,double *result)
         }
     }
 }
+
+//一级DWT分解函数
+void dwtDec(double *signal, double *approx, double *detail, int N) {
+    int i, j;
+    double tempApprox[N/2];
+    double tempDetail[N/2];
+    // 计算近似系数
+    for (i = 0; i < N/2; i++) {
+        tempApprox[i] = 0;
+        for (j = 0; j < 8; j++) {
+            if (2*i + j < N) {
+                tempApprox[i] += signal[2*i + j] * db5Dec[j];
+            }
+        }
+    }
+    // 计算细节系数
+    for (i = 0; i < N/2; i++) {
+        tempDetail[i] = 0;
+        for (j = 0; j < 8; j++) {
+            if (2*i + j + 4 < N) {
+                tempDetail[i] += signal[2*i + j + 4] * db5Dec[j];
+            } else {
+                tempDetail[i] += signal[2*i + j + 4 - N] * db5Dec[j];
+            }
+        }
+    }
+    // 进行下采样
+    for (i = 0; i < N/2; i++) {
+        approx[i] = tempApprox[i];
+        detail[i] = tempDetail[i];
+    }
+}
+//多级DWT分解函数
+void multiLevelDwtDec(double *signal, double *approx, double *detail, int N, int levels) {
+    double tempSignal[N];
+    int currentLevel = 0;
+    int currentN = N;
+    // 初始化临时信号数组
+    memcpy(tempSignal, signal, N * sizeof(double));
+    while (currentLevel < levels) {
+        // 分解当前信号
+        dwtDec(tempSignal, approx + currentN/2 * currentLevel, detail + currentN/2 * currentLevel, currentN);
+        // 更新当前信号为近似系数
+        memcpy(tempSignal, approx + currentN/2 * currentLevel, (currentN/2) * sizeof(double));
+        currentN /= 2;
+        currentLevel++;
+    }
+}
+// 一级IDWT重构函数
+void idwtRec(double *approx, double *detail, double *reconstructed, int N) {
+    int i, j;
+    double tempReconstructed[N];
+    // 计算重构信号
+    for (i = 0; i < N; i++) {
+        tempReconstructed[i] = 0;
+        for (j = 0; j < 8; j++) {
+            if (i - j >= 0) {
+                tempReconstructed[i] += approx[i/2] * db5Rec[j];
+            }
+            if (i - j - 4 >= 0) {
+                tempReconstructed[i] += detail[i/2] * db5Rec[j];
+            } else {
+                tempReconstructed[i] += detail[i/2 + N/2 - i] * db5Rec[j];
+            }
+        }
+    }
+    // 复制重构后的信号到输出数组
+    memcpy(reconstructed, tempReconstructed, N * sizeof(double));
+}
+// 多级IDWT重构函数
+void multiLevelIdwtRec(double *approx, double *detail, double *reconstructed, int N, int levels) {
+    double tempApprox[N];
+    double tempDetail[N];
+    double tempSignal[N];
+    int currentLevel = 0;
+    int currentN = N / (1 << levels); // 计算最后一级的信号长度
+    // 初始化临时信号数组
+    memcpy(tempSignal, approx + N/2 * (levels - 1), currentN * sizeof(double));
+    while (currentLevel < levels) {
+        // 复制当前级的近似系数和细节系数到临时数组
+        memcpy(tempApprox, approx + N/2 * (levels - 1 - currentLevel), currentN * sizeof(double));
+        memcpy(tempDetail, detail + N/2 * (levels - 1 - currentLevel), currentN * sizeof(double));
+        // 重构当前信号
+        idwtRec(tempApprox, tempDetail, tempSignal, currentN * 2);
+        // 更新当前信号长度
+        currentN *= 2;
+        currentLevel++;
+    }
+    // 复制最终重构的信号到输出数组
+    memcpy(reconstructed, tempSignal, N * sizeof(double));
+}
+//小波变换处理
+void wavelet_processing(double *input, int n, double *result,int levels) 
+{
+    double approx[n];
+    double detail[n];
+    multiLevelDwtDec(input, approx, detail, n, levels);
+    multiLevelIdwtRec(approx, detail, result, n, levels);
+}
 //阈值处理
-void threshold_processing(double *input, int n, double threshold,double *result) {
-    for (int i = 0; i < n; i++) {
+void threshold_processing(double *input, int n, double threshold,double *result) 
+{
+    for (int i = 0; i < n; i++) 
+    {
         if (input[i] > threshold) {
             result[i] = input[i];
         } else {
@@ -181,10 +291,16 @@ double differential_calculation(vector_t *_vector_t, int32_t n) {
 }
 //心率计算
 double heart_rate_calculation(BCG_signal_t *_BCG_signal_t) {
+    //多项式拟合消除趋势项
     fit_calculation(_BCG_signal_t->origin_value, sample_count, 5, _BCG_signal_t->modify_value_first);
-    threshold_processing(_BCG_signal_t->modify_value_first, sample_count, 0.0f, _BCG_signal_t->modify_value_second);
-    extreme_extraction(_BCG_signal_t->modify_value_second, sample_count, _BCG_signal_t->modify_value_third);
-    x_vector_count=partial_extreme_extraction(_BCG_signal_t->modify_value_third, sample_count, _BCG_signal_t->modify_value_fourth, x_vector);
+    // 小波变换处理
+    wavelet_processing(_BCG_signal_t->modify_value_first, sample_count, _BCG_signal_t->modify_value_second, 3);
+    // 阈值处理
+    threshold_processing(_BCG_signal_t->modify_value_second, sample_count, 0.0f, _BCG_signal_t->modify_value_third);
+    // 提取极值点
+    extreme_extraction(_BCG_signal_t->modify_value_third, sample_count, _BCG_signal_t->modify_value_fourth);
+    // 局部极值点提取
+    x_vector_count=partial_extreme_extraction(_BCG_signal_t->modify_value_fourth, sample_count, _BCG_signal_t->modify_value_fifth, x_vector);
     double heart_rate = differential_calculation(x_vector, x_vector_count);
     return heart_rate;
 }
